@@ -188,7 +188,7 @@ Endilikda siz tranzaksiyalarni boshqa xorijiy valyutalarda kiritishingiz mumkin,
   * Body (JSON):
     ```json
     {
-        "original_amount": 10.00,
+        "original_amount": 100000.00,
         "original_currency": "USD",
         "account": 2,
         "category": 1,
@@ -200,7 +200,7 @@ Endilikda siz tranzaksiyalarni boshqa xorijiy valyutalarda kiritishingiz mumkin,
   * Body (JSON):
     ```json
     {
-        "original_amount": 20.00,
+        "original_amount": 20000.00,
         "original_currency": "EUR",
         "account": 2,
         "category": 2,
